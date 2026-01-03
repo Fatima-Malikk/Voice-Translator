@@ -1,0 +1,10 @@
+#node modules
+node_modules/
+
+#envoirment variables
+.env
+
+#temp files
+*.log
+*.temp
+temp-*.webm
